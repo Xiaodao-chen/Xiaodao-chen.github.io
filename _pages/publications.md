@@ -17,6 +17,24 @@ It's also easier to view them in time order on Google Scholar, as I sort my work
     <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
           <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
             <td style="padding:20px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
+              <img src="../images/poinsot.gif" alt="POINSOT" style="border-style: none" >
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
+                <papertitle>POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation
+                </papertitle>
+              <br>
+              <strong>Hongming Chen<sup>*</sup></strong>, Yudong Fan<sup>*</sup>, Qize Yu<sup>*</sup>, Xinhang Liu, Hongxi Wang, Ziliang Li, Teli Ma, Jiangpeng Hu, Zewei Zhang, Peize Liu, Zhuoran Li, Zehui Zhao, Liang Pan, Heming Wang, Yuntao Ma, Qiming Zhang, Ping Luo, Tingxiang Fan
+              <br>
+              <em>arXiv preprint, 2026</em><br>
+              <a href="https://arxiv.org/abs/2612.42774"><img src="https://img.shields.io/badge/ArXiv-2612.42774-da282a.svg"/></a>
+              <a href="https://www.youtube.com/watch?v=4sbmlbD39kU"><img alt="Youtube" src="https://img.shields.io/badge/Video-Youtube-red"/></a>
+              <a href="https://xiaodao-chen.github.io/poinsot/"><img alt="Website" src="https://img.shields.io/badge/Proj-Website-green"/></a>
+            </td>
+          </tr>
+    </table>
+    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+          <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
+            <td style="padding:20px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
               <img src="../images/light-loco-parkour.gif" alt="Light-Loco-Parkour" style="border-style: none" >
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
@@ -25,7 +43,6 @@ It's also easier to view them in time order on Google Scholar, as I sort my work
               <br>
               <strong>Hongming Chen</strong>, Zhuoran Li, Hongxi Wang, Jiangpeng Hu, Ziliang Li, Peize Liu, QingRui Zhao, Xuhao Liu, Liang Pan, Ximin Lyu, Yuntao Ma, Tingxiang Fan
               <br>
-              <em>Transactions on Robotics (T-RO) underreview</em><br>
               <a href="https://arxiv.org/abs/2608.02653"><img src="https://img.shields.io/badge/ArXiv-2608.02653-da282a.svg"/></a>
               <a href="https://www.youtube.com/watch?v=96Rfm7OmHjY"><img alt="Youtube" src="https://img.shields.io/badge/Video-Youtube-red"/></a>
               <a href="https://bilibili.com/video/BV1rqMo6XEy4/?spm_id_from=333.337.search-card.all.click"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-blue"/></a>
