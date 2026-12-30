@@ -174,7 +174,7 @@ It's also easier to view them in time order on Google Scholar, as I sort my work
                 <papertitle>LightNav-0: Eliciting VLM Spatial Intelligence for Generalist Embodied Navigation
                 </papertitle>
               <br>
-              Shaoan Wang, Aocheng Luo, Fei Huang, Jingyi Xu, Xiaoyang Wang, Yueyu Wang, Qianli Ma, Fan Yang, Ran Mei, Jia Wei, Jiangpeng Hu, Xuhao Liu, <strong>Hongming Chen</strong>, Yuanbin Shao, Yiyang Lin, Ziliang Li, Liang Pan, Xinhang Liu, Yuntao Ma, Tingxiang Fan
+              Light Origins
               <br>
               <em>Technical Report, 2026</em><br>
               <a href="https://arxiv.org/abs/2608.30935"><img src="https://img.shields.io/badge/ArXiv-2608.30935-da282a.svg"/></a>
